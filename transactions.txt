@@ -1,0 +1,8 @@
+2025-08-28 00:07:12 | Check Balance | Amount: 0 | Balance: 5000
+2025-08-28 00:07:22 | Deposit | Amount: 1000.0 | Balance: 6000.0
+2025-08-28 00:09:48 | Check Balance | Amount: 0 | Balance: 5000
+2025-08-28 00:17:10 | Deposit | Amount: 500.0 | Balance: 5500.0
+2025-08-28 00:25:04 | Deposit | Amount: 50.0 | Balance: 5050.0
+2025-08-28 00:41:59 | Withdraw | Amount: 50.0 | Balance: 4950.0
+2025-08-28 00:54:24 | Check Balance | Amount: 0 | Balance: 5000
+2025-08-28 00:54:53 | Withdraw | Amount: 500.0 | Balance: 4500.0
